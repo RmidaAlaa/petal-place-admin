@@ -1,3 +1,4 @@
+-- Author: Ala Rmida
 -- Create database
 CREATE DATABASE petal_place;
 
