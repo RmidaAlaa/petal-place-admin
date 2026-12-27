@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import { useEffect, useRef } from 'react';
 
 interface Petal {

@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import React from 'react';
 import { ScrollArea, ScrollBar } from '@/components/ui/scroll-area';
 import { Badge } from '@/components/ui/badge';

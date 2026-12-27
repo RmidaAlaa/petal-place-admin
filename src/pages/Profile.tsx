@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import React from 'react';
 import Navigation from '@/components/Navigation';
 import UserProfile from '@/components/UserProfile';

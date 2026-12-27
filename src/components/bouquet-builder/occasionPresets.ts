@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import redRose from '@/assets/flowers/red-rose.png';
 import pinkRose from '@/assets/flowers/pink-rose.png';
 import whiteRose from '@/assets/flowers/white-rose.png';

@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import React, { useState } from 'react';
 import { MessageCircle, X } from 'lucide-react';
 

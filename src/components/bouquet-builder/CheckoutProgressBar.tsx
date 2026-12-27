@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import React from 'react';
 import { Badge } from '@/components/ui/badge';
 import { Flower2, Package, CreditCard, Truck, CheckCircle2 } from 'lucide-react';

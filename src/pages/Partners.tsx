@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import React, { useState, useEffect } from 'react';
 import Navigation from '@/components/Navigation';
 import { Card, CardContent } from '@/components/ui/card';

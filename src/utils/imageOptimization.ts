@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 /**
  * Image optimization utilities for performance
  */

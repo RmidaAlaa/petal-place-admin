@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import express from 'express';
 import { pool } from '../database/connection';
 import { authenticateToken } from '../middleware/auth';

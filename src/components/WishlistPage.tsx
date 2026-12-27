@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import React from 'react';
 import { useWishlist } from '@/contexts/WishlistContext';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';

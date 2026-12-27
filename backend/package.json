@@ -1,5 +1,6 @@
 {
   "name": "petal-place-backend",
+  "author": "Ala Rmida",
   "version": "1.0.0",
   "description": "Backend API for Petal Place flower marketplace",
   "main": "dist/server.js",

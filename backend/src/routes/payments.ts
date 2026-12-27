@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import express, { Request, Response } from 'express';
 import Stripe from 'stripe';
 import { authenticateToken, AuthRequest } from '../middleware/auth';

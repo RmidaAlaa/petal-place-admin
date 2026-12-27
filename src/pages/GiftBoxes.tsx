@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import React, { useState } from 'react';
 import Navigation from '@/components/Navigation';
 import ProductCard from '@/components/ProductCard';

@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import { useState, useEffect, ImgHTMLAttributes } from 'react';
 import { getBlurDataURL } from '@/utils/imageOptimization';
 

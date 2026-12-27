@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import React, { createContext, useContext, useState, useEffect, ReactNode } from 'react';
 
 export type Language = 'en' | 'ar';

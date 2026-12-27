@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import { useState, useEffect } from 'react';
 import { supabase } from '@/integrations/supabase/client';
 import { FlowerData } from '@/components/bouquet-builder/FlowerCard';

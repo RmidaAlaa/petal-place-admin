@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 // Email Service for Roses Garden
 // Handles all email notifications and confirmations
 

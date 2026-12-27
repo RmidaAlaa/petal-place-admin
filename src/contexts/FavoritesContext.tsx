@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import React, { createContext, useContext, useReducer, ReactNode } from 'react';
 
 export interface FavoriteItem {

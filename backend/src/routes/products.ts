@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import express from 'express';
 import { ProductModel } from '../models/Product';
 import { authenticateToken, requireVendor, requireAdmin } from '../middleware/auth';

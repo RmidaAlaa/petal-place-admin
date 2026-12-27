@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import { supabase } from '@/integrations/supabase/client';
 
 export interface Product {

@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import React from 'react';
 import { Button } from './ui/button';
 import { Share2, Facebook, Twitter, Instagram, Link as LinkIcon, MessageCircle, Mail } from 'lucide-react';

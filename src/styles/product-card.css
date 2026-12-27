@@ -1,3 +1,4 @@
+/* Author: Ala Rmida */
 .product-card {
   @apply relative bg-background rounded-xl shadow-md transition-all duration-300 hover:shadow-lg;
 

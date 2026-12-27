@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import React, { createContext, useContext, useReducer, useEffect, ReactNode } from 'react';
 import { authService, User, LoginCredentials, RegisterData, PasswordResetData, PasswordUpdateData, ProfileUpdateData } from '../services/authService';
 import { useEmail } from './EmailContext';

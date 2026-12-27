@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import { useState, useMemo, useEffect } from "react";
 import { useSearchParams, useNavigate } from "react-router-dom";
 import Navigation from "@/components/Navigation";

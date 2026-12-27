@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import dotenv from 'dotenv';
 
 dotenv.config();

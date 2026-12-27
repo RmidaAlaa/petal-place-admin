@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 export interface RegisterRequestBody {
   email: string;
   password: string;

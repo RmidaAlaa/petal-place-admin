@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 export interface AuthFormData {
   email: string;
   password: string;

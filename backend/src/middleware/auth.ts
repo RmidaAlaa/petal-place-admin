@@ -1,3 +1,4 @@
+// Author: Ala Rmida
 import { Request, Response, NextFunction } from 'express';
 import jwt from 'jsonwebtoken';
 import { UserModel } from '../models/User';
